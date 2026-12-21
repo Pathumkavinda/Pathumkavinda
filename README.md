@@ -16,7 +16,7 @@
 ---
 
 ### 🛠️ Languages and Tools
-*(ඔයා දන්න languages විතරක් තියාගෙන අනිත් ඒවා අයින් කරන්න, නැත්නම් තව add කරගන්න)*
+
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
